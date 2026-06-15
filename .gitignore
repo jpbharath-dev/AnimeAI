@@ -1,0 +1,13 @@
+# Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# API Keys (Crucial)
+.env
+
+# Local Media / Outputs
+character.mp4
+character.png
+temp_voice.wav
